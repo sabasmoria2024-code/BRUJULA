@@ -23,3 +23,5 @@
 @media(max-width:700px){.hero{display:block;min-height:680px}.hero-art{position:absolute;inset:0;height:auto;opacity:1}.hero-cover{object-position:center 72%}.hero-copy{padding:40px 24px 36px}.hero h1{font-size:43px}}
 
 .creator-credit{font-size:8px;opacity:.72;white-space:nowrap}@media(max-width:700px){footer{flex-wrap:wrap}.creator-credit{width:100%;text-align:right}}
+
+.install-button{height:40px;padding:0 13px;border:1px solid var(--line);border-radius:4px;background:var(--paper);color:var(--forest);font:600 11px var(--font-ui);cursor:pointer}.install-button:hover{background:#edf0e7}.install-button[hidden]{display:none!important}

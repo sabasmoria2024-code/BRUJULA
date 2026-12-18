@@ -23,3 +23,7 @@ La app incluye guías de campo y astronomía básica. La fase lunar del inicio e
 Para probar la geolocalización, la brújula y el modo sin conexión, sirve la carpeta desde `localhost` o una web segura (HTTPS). Abrir el archivo directamente puede limitar esas funciones del navegador.
 
 Las guías son informativas. Adapta cualquier consejo a las condiciones y reglas locales.
+
+## Instalar en el teléfono
+
+Publica el sitio en HTTPS. Android: abre con Chrome y elige **Instalar** o menú ⋮ → **Instalar aplicación**. iPhone: abre con Safari → **Compartir** → **Agregar a pantalla de inicio**. La primera vez abre la app con internet para guardar sus guías y luego prueba modo avión. Consulta [INSTALAR-APP.md](INSTALAR-APP.md) para configurar GitHub Pages gratis.
