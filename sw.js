@@ -1,6 +1,6 @@
-const CACHE='brujula-v26';
+const CACHE='brujula-v27';
 const APP_SHELL=[
-  './','./index.html','./styles.css?v=26','./app.js?v=26','./extras.js?v=26',
+  './','./index.html','./styles.css?v=27','./app.js?v=27','./extras.js?v=27','./privacidad.html',
   './manifest.webmanifest','./assets/icons/icon-192.png','./assets/icons/icon-512.png',
   './assets/icons/icon-512-maskable.png','./assets/1_heridas.png','./assets/2_atragantamiento.png',
   './assets/3_vendajes.png','./assets/refugio.jpeg','./assets/nudos.jpeg',
