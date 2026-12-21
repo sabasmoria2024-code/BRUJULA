@@ -25,3 +25,6 @@
 .creator-credit{font-size:8px;opacity:.72;white-space:nowrap}@media(max-width:700px){footer{flex-wrap:wrap}.creator-credit{width:100%;text-align:right}}
 
 .install-button{height:40px;padding:0 13px;border:1px solid var(--line);border-radius:4px;background:var(--paper);color:var(--forest);font:600 11px var(--font-ui);cursor:pointer}.install-button:hover{background:#edf0e7}.install-button[hidden]{display:none!important}
+
+/* Ajustes de pantalla completa para Brújula instalada en iPhone. */
+@media (display-mode: standalone) { body { padding-bottom: env(safe-area-inset-bottom, 0px); } .topbar { height: calc(65px + env(safe-area-inset-top, 0px)); padding-top: env(safe-area-inset-top, 0px); } .modal-backdrop { padding-top: calc(20px + env(safe-area-inset-top, 0px)); padding-bottom: calc(20px + env(safe-area-inset-bottom, 0px)); } .modal { max-height: calc(88dvh - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)); } }

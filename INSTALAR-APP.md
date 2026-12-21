@@ -15,8 +15,9 @@ Brújula se instala como una **app web (PWA)**; no hay que descargar un APK ni p
 2. Toca **Compartir**.
 3. Desplázate y pulsa **Agregar a pantalla de inicio**.
 4. Activa **Abrir como app web**, si aparece, y pulsa **Agregar**.
+5. Abre Brújula desde el icono nuevo de la pantalla de inicio.
 
-En iPhone, Safari agrega la app desde su menú Compartir; el botón de Brújula muestra estos pasos porque Safari no ofrece el mismo aviso automático de instalación que Chrome en Android.
+En iPhone, Safari agrega Brújula desde su menú Compartir; el botón de instalación de la app muestra estos pasos porque Safari no ofrece el mismo aviso automático que Chrome en Android.
 
 ## Computadora · Chrome o Edge
 

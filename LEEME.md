@@ -27,3 +27,8 @@ Las guías son informativas. Adapta cualquier consejo a las condiciones y reglas
 ## Instalar en el teléfono
 
 Publica el sitio en HTTPS. Android: abre con Chrome y elige **Instalar** o menú ⋮ → **Instalar aplicación**. iPhone: abre con Safari → **Compartir** → **Agregar a pantalla de inicio**. La primera vez abre la app con internet para guardar sus guías y luego prueba modo avión. Consulta [INSTALAR-APP.md](INSTALAR-APP.md) para configurar GitHub Pages gratis.
+
+
+## iPhone / iOS
+
+Brújula se instala desde Safari como app web (PWA). Abre la dirección HTTPS, usa **Compartir → Agregar a pantalla de inicio** y luego inicia desde el nuevo icono. La pantalla instalada respeta la zona segura superior y el indicador inferior de iPhone. Esta modalidad no requiere Xcode ni publicación en App Store.
